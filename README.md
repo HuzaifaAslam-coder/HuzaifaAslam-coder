@@ -8,7 +8,7 @@ I'm looking for a data role in the UK.
 Python · SQL · pandas · scikit-learn · Power BI / Tableau · Git
 
 ## Projects
-- **Fraud detection (cost-sensitive):** coming soon
+- **Fraud detection (cost-sensitive):** Complete
 - **UK cyber risk dashboard:** coming soon
 
 ## Contact
