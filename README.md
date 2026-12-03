@@ -8,8 +8,9 @@ I'm looking for a data role in the UK.
 Python · SQL · pandas · scikit-learn · Power BI / Tableau · Git
 
 ## Projects
-- **Fraud detection (cost-sensitive):** Complete
+- **[Fraud detection (cost-sensitive)](https://github.com/HuzaifaAslam-coder/fraud-detection-cost-sensitive):** XGBoost, SHAP and a cost-based threshold on 284,807 transactions
 - **UK cyber risk dashboard:** coming soon
+- 
 
 ## Contact
 LinkedIn: linkedin.com/in/huzaifa-aslam-474ab4151
