@@ -9,8 +9,10 @@ Python · SQL · pandas · scikit-learn · Power BI / Tableau · Git
 
 ## Projects
 - **[Fraud detection (cost-sensitive)](https://github.com/HuzaifaAslam-coder/fraud-detection-cost-sensitive):** XGBoost, SHAP and a cost-based threshold on 284,807 transactions
-- **UK cyber risk dashboard:** coming soon
-- 
+- **Mule account detection:** coming soon
+- **NHS data pipeline and A&E dashboard:** coming soon
+- **Hospital readmission risk (fairness audit and model card):** coming soon
+- **Explainable risk-scoring app (Streamlit):** coming soon
 
 ## Contact
 LinkedIn: linkedin.com/in/huzaifa-aslam-474ab4151
