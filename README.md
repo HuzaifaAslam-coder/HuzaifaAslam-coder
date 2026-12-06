@@ -8,10 +8,22 @@ I'm looking for a data role in the UK.
 Python · SQL · pandas · scikit-learn · Power BI / Tableau · Git
 
 ## Projects
-- **[Fraud detection (cost-sensitive)](https://github.com/HuzaifaAslam-coder/fraud-detection-cost-sensitive):** XGBoost, SHAP and a cost-based threshold on 284,807 transactions
+
+### Healthcare (NHS)
 - **[NHS data pipeline and A&E dashboard](https://github.com/HuzaifaAslam-coder/nhs-ae-pipeline-dashboard):** Python pipeline for NHS England A&E data, with a [live Streamlit dashboard](https://nhs-ae-pipeline-dashboard.streamlit.app/)
 - **Hospital readmission risk (fairness audit and model card):** in progress
+- **Did NHS AI cut discharge delays?:** coming soon
+- **Diabetes risk map (Greater Manchester):** coming soon
+- **Forecasting NHS waits (RTT and ADHD):** coming soon
+- **Predicting missed appointments fairly:** coming soon
+- **Testing AI scribes for safety:** coming soon
+
+### Finance and business
+- **[Fraud detection (cost-sensitive)](https://github.com/HuzaifaAslam-coder/fraud-detection-cost-sensitive):** XGBoost, SHAP and a cost-based threshold on 284,807 transactions
 - **Explainable risk-scoring app (Streamlit):** coming soon
+- **Stopping scams before payment:** coming soon
+- **What does a cyber attack cost?:** coming soon
+- **Scope 3 carbon estimator:** coming soon
 
 ## Contact
 LinkedIn: linkedin.com/in/huzaifa-aslam-474ab4151
