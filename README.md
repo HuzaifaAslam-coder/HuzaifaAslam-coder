@@ -31,5 +31,5 @@ Python · SQL · pandas · scikit-learn · Power BI / Tableau · Git
 - **Cutting business energy costs:** coming soon
   
 ## Contact
-LinkedIn: linkedin.com/in/huzaifa-aslam-474ab4151
+LinkedIn: [Huzaifa Aslam](https://www.linkedin.com/in/huzaifa-aslam-data/)
 Email: huzaifaaslam174@gmail.com
