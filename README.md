@@ -11,7 +11,7 @@ Python · SQL · pandas · scikit-learn · Power BI / Tableau · Git
 
 ### Healthcare (NHS)
 - **[NHS data pipeline and A&E dashboard](https://github.com/HuzaifaAslam-coder/nhs-ae-pipeline-dashboard):** Python pipeline for NHS England A&E data, with a [live Streamlit dashboard](https://nhs-ae-pipeline-dashboard.streamlit.app/)
-- **Hospital readmission risk (fairness audit and model card):** in progress
+- **[Hospital readmission risk (fairness audit and model card)](https://github.com/HuzaifaAslam-coder/readmission-risk-fair)**
 - **Did NHS AI cut discharge delays?:** coming soon
 - **Diabetes risk map (Greater Manchester):** coming soon
 - **Forecasting NHS waits (RTT and ADHD):** coming soon
