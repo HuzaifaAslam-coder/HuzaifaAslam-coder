@@ -25,6 +25,11 @@ Python · SQL · pandas · scikit-learn · Power BI / Tableau · Git
 - **What does a cyber attack cost?:** coming soon
 - **Scope 3 carbon estimator:** coming soon
 
+### SQL
+- **Amazon last-mile delivery analysis:** coming soon
+- **Spotting UK shell companies:** coming soon
+- **Cutting business energy costs:** coming soon
+  
 ## Contact
 LinkedIn: linkedin.com/in/huzaifa-aslam-474ab4151
 Email: huzaifaaslam174@gmail.com
