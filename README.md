@@ -26,7 +26,7 @@ Python · SQL · pandas · scikit-learn · Power BI / Tableau · Git
 - **Scope 3 carbon estimator:** coming soon
 
 ### SQL
-- **Amazon last-mile delivery analysis:** coming soon
+- **[Amazon last-mile delivery analysis](https://github.com/HuzaifaAslam-coder/amazon-last-mile-sql):** DuckDB, window functions and CTEs on 6,112 routes and 1.46 million parcels, with lessons for UK delivery
 - **Spotting UK shell companies:** coming soon
 - **Cutting business energy costs:** coming soon
   
