@@ -9,10 +9,13 @@ Python · SQL · pandas · scikit-learn · Power BI / Tableau · Git
 
 ## Projects
 
+### Data engineering (Azure)
+- **[NHS lakehouse on Azure](https://github.com/HuzaifaAslam-coder/nhs-azure-lakehouse):** end-to-end pipeline on NHS England A&E data with ADF, ADLS Gen2, Databricks (Bronze / Silver / Gold, Delta Lake) and Power BI. 🚧 In progress
+
 ### Healthcare (NHS)
 - **[NHS data pipeline and A&E dashboard](https://github.com/HuzaifaAslam-coder/nhs-ae-pipeline-dashboard):** Python pipeline for NHS England A&E data, with a [live Streamlit dashboard](https://nhs-ae-pipeline-dashboard.streamlit.app/)
 - **[Hospital readmission risk (fairness audit and model card)](https://github.com/HuzaifaAslam-coder/readmission-risk-fair)**
-- **Did NHS AI cut discharge delays?:** coming soon
+- **Did NHS AI cut discharge delays?:** In Progress
 - **Diabetes risk map (Greater Manchester):** coming soon
 - **Forecasting NHS waits (RTT and ADHD):** coming soon
 - **Predicting missed appointments fairly:** coming soon
