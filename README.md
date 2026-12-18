@@ -17,7 +17,6 @@ Python · SQL · pandas · scikit-learn · Power BI / Tableau · Git
 - **[Hospital readmission risk (fairness audit and model card)](https://github.com/HuzaifaAslam-coder/readmission-risk-fair)**
 - **[Will the NHS waiting list fall? Forecasting 7.4m waits](https://github.com/HuzaifaAslam-coder/rtt-waiting-list-forecaster):** stock-flow model that beat five time-series models, with a 12-month forecast, "what if" scenarios and Greater Manchester trusts. [Live app](https://rtt-waiting-list-forecaster-nkkkujkhqewmgms5hrfsjm.streamlit.app/)
 - **Diabetes risk map (Greater Manchester):** coming soon
-- **Forecasting NHS waits (RTT and ADHD):** coming soon
 - **Predicting missed appointments fairly:** coming soon
 - **Testing AI scribes for safety:** coming soon
 
