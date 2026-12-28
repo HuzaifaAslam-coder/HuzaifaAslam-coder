@@ -30,7 +30,11 @@ Python · SQL · pandas · scikit-learn · Power BI / Tableau · Git
 ### SQL
 - **[Amazon last-mile delivery analysis](https://github.com/HuzaifaAslam-coder/amazon-last-mile-sql):** DuckDB, window functions and CTEs on 6,112 routes and 1.46 million parcels, with lessons for UK delivery
 - **Spotting UK shell companies:** coming soon
-- **Cutting business energy costs:** coming soon  
+- **Cutting business energy costs:** coming soon
+
+### Excel
+- **[Retail media uplift: displays and mailers, or just the price cut?](https://github.com/HuzaifaAslam-coder/retail-media-uplift-excel):** Excel dashboard and break-even calculator on 47,788 rows of supermarket data. Display and mailer together showed a 420% uplift, but 61% to 320% when weeks with similar price cuts were compared
+
 ## Contact
 LinkedIn: [Huzaifa Aslam](https://www.linkedin.com/in/huzaifa-aslam-data/)
 Email: huzaifaaslam174@gmail.com
