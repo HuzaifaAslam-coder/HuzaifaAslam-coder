@@ -5,7 +5,13 @@ I work in Amazon operations and build projects with Python, SQL and machine lear
 I'm looking for a data role in the UK.
 
 ## Skills
-Python · SQL · pandas · scikit-learn · Power BI / Tableau · Git
+**Analysis:** Excel (PivotTables, SUMIFS, INDEX MATCH, dashboards) · SQL (DuckDB, window functions, CTEs) · Python (pandas)
+
+**Machine learning:** scikit-learn · XGBoost · LightGBM · SHAP · forecasting · fairness checks
+
+**Dashboards and tools:** Streamlit · Power BI · Tableau · Git and GitHub
+
+**Learning now:** Azure Data Factory · Databricks · Delta Lake
 
 ## Projects
 
